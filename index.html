@@ -122,18 +122,18 @@
               </div>
               <div class="flow-node">
                 <div class="flow-step-num blue">3</div>
-                <h3>Pick Default Solution</h3>
+                <h3>Let Codex Edit</h3>
                 <p>
-                  Skim Codex's plain-English summary, pick the default solution, and ask for
-                  tweaks if needed.
+                  Codex updates the files and gives you a quick plain-English recap. Ask for
+                  tweaks if you want!
                 </p>
               </div>
               <div class="flow-node">
                 <div class="flow-step-num ink">4</div>
-                <h3>Commit &amp; Push ✨</h3>
+                <h3>Push &amp; Check Live ✨</h3>
                 <p>
-                  Push to <code>main</code> — that automatically triggers a live production
-                  build in ~1–2 minutes!
+                  Tell Codex to commit &amp; push to <code>main</code> — wait ~1–2 minutes,
+                  then check it live!
                 </p>
               </div>
             </div>
@@ -397,38 +397,38 @@
                     <span class="step-check-label">Mark done</span>
                   </button>
                 </div>
-                <h3>Review &amp; default choose the solution</h3>
+                <h3>Let Codex make the edit</h3>
                 <p>
-                  Give Codex 30–60 seconds to read the files, make the edit, and run a quick
-                  safety check. When it finishes, you'll see a plain-English summary and a
-                  preview of the changes.
+                  Give Codex 30–60 seconds to update the files and run a quick safety check.
+                  When it finishes, you'll see a plain-English recap of what it changed.
                 </p>
                 <ul class="step-bullets">
                   <li>
-                    <strong>Default choose solution:</strong> If Codex presents a solution
-                    (or multiple options), pick the <strong>default / top solution</strong>
-                    unless another one clearly sounds better to you.
+                    <strong>Skim the recap &amp; roll with it:</strong> You don't need to
+                    read the code — if the summary sounds right, you're good to push and
+                    check it live!
                   </li>
                   <li>
-                    <strong>Ignore scary-looking code lines:</strong> Green lines
-                    (<code>+</code>) are what Codex added; red lines (<code>-</code>) are
-                    what it removed — just like Track Changes in Google Docs!
+                    <strong>Ignore scary-looking code lines:</strong> If you peek at the
+                    changes, green lines (<code>+</code>) are what Codex added and red lines
+                    (<code>-</code>) are what it removed — just like Track Changes in Google
+                    Docs!
                   </li>
                   <li>
-                    <strong>Want a tiny tweak?</strong> Reply right in the same chat:
+                    <strong>Want a quick tweak first?</strong> Reply right in the same chat:
                     <em>"Make the heading slightly smaller"</em> or <em>"Change the wording
-                    to..."</em> until it feels just right!
+                    to..."</em> until it feels right!
                   </li>
                 </ul>
               </div>
 
               <!-- Annotated Illustration 3 -->
-              <div class="mockup" aria-label="Illustration of Codex summary, diff preview, and choosing the default solution">
+              <div class="mockup" aria-label="Illustration of Codex plain-English edit recap and track-changes preview">
                 <div class="mockup-bar">
                   <div class="mockup-dots" aria-hidden="true">
                     <span></span><span></span><span></span>
                   </div>
-                  <div class="mockup-title">Codex · Solution Ready</div>
+                  <div class="mockup-title">Codex · Edit Complete</div>
                 </div>
                 <div class="mockup-body">
                   <div class="mock-summary-box">
@@ -452,9 +452,9 @@
                   <div class="mock-solution-row">
                     <span class="mock-sol-pill">
                       <span>✓</span>
-                      <span>Choose Solution (Default)</span>
+                      <span>Ready to push to main</span>
                     </span>
-                    <span class="mock-sol-alt">Ask for a follow-up tweak</span>
+                    <span class="mock-sol-alt">Or ask for a follow-up tweak</span>
                   </div>
                 </div>
               </div>
@@ -470,23 +470,20 @@
                     <span class="step-check-label">Mark done</span>
                   </button>
                 </div>
-                <h3>Commit &amp; push to <code>main</code></h3>
+                <h3>Tell Codex to commit &amp; push to <code>main</code></h3>
                 <p>
-                  Happy with the change? Time to save it and send it up to GitHub! You have
-                  two super easy ways to do this — pick whichever feels easiest in the
-                  moment:
+                  Sounds good? Just tell Codex to ship it — no Git buttons or commands to
+                  memorize!
                 </p>
                 <ul class="step-bullets">
                   <li>
-                    <strong>Way A (Click the button):</strong> Click
-                    <strong>Commit &amp; Push</strong> in Codex (with a cute short note like
-                    <em>"Add Jasmine Milk Tea to /secret menu"</em>) targeting
-                    <code>main</code>.
+                    <strong>Just type:</strong>
+                    <em>"Looks great! Please commit and push this to <code>main</code>."</em>
                   </li>
                   <li>
-                    <strong>Way B (Even easier — just tell Codex!):</strong> Type
-                    <em>"Looks great! Please commit and push this to <code>main</code>."</em>
-                    and let Codex handle the Git commands for you!
+                    <strong>Codex does the rest:</strong> It writes a neat summary note,
+                    saves the snapshot, and pushes it straight up to GitHub on
+                    <code>main</code>.
                   </li>
                 </ul>
                 <div class="tip-note blue">
@@ -497,27 +494,32 @@
               </div>
 
               <!-- Annotated Illustration 4 -->
-              <div class="mockup" aria-label="Illustration of committing and pushing changes to main">
+              <div class="mockup" aria-label="Illustration of asking Codex to commit and push changes to main">
                 <div class="mockup-bar">
                   <div class="mockup-dots" aria-hidden="true">
                     <span></span><span></span><span></span>
                   </div>
-                  <div class="mockup-title">Git · Save &amp; Publish</div>
+                  <div class="mockup-title">Codex · Commit &amp; Push</div>
                 </div>
                 <div class="mockup-body">
-                  <div>
-                    <span class="mock-commit-label">Commit Message (short &amp; sweet)</span>
-                    <div class="mock-commit-input">
-                      Add Jasmine Milk Tea to /secret reception menu
+                  <div class="mock-composer">
+                    <div class="mock-composer-text" style="margin-bottom: 0.55rem;">
+                      "Looks great! Please commit and push this to <code>main</code>."
+                    </div>
+                    <div class="mock-composer-footer">
+                      <span style="font-size: 0.74rem; color: var(--graphite);">
+                        Let Codex handle Git ✨
+                      </span>
+                      <span class="mock-send-btn">
+                        <span>Send</span>
+                        <span>↑</span>
+                      </span>
                     </div>
                   </div>
-                  <div class="mock-row" style="font-size: 0.78rem; color: var(--graphite);">
-                    <span>Target branch: <code>main</code></span>
-                    <span>1 file changed</span>
-                  </div>
-                  <div class="mock-push-btn">
-                    <span>Commit &amp; Push to main</span>
-                    <span>↗</span>
+                  <div class="mock-summary-box">
+                    <strong>✓ Committed &amp; pushed to <code>main</code>!</strong>
+                    Saved as <em>"Add Jasmine Milk Tea to /secret menu"</em> — live deploy
+                    started!
                   </div>
                 </div>
               </div>
@@ -1273,7 +1275,7 @@ You are helping **Mary** make content updates, visual tweaks, and `/secret` wedd
             </div>
 
             <div class="glossary-filters" role="group" aria-label="Filter glossary by category">
-              <button type="button" class="filter-pill active" data-glossary-filter="all">All (14)</button>
+              <button type="button" class="filter-pill active" data-glossary-filter="all">All (13)</button>
               <button type="button" class="filter-pill" data-glossary-filter="codex">Codex &amp; AI</button>
               <button type="button" class="filter-pill" data-glossary-filter="git">Git &amp; GitHub</button>
               <button type="button" class="filter-pill" data-glossary-filter="live">Going Live</button>
@@ -1335,10 +1337,10 @@ You are helping **Mary** make content updates, visual tweaks, and `/secret` wedd
                 <span class="glossary-emoji" aria-hidden="true">🎯</span>
                 <span class="pill pill-pink">Codex &amp; AI</span>
               </div>
-              <h3 class="glossary-term">Solution &amp; Diff</h3>
+              <h3 class="glossary-term">Diff (Track Changes)</h3>
               <p class="glossary-def">
-                Codex's proposed edit! A "diff" highlights added lines in green and removed
-                lines in red.
+                The quick preview of Codex's edits — added lines show up in green and
+                removed lines show up in red.
               </p>
               <div class="glossary-analogy">
                 Wedding version: Track Changes on the wedding program proof before sending
@@ -1487,23 +1489,6 @@ You are helping **Mary** make content updates, visual tweaks, and `/secret` wedd
               <div class="glossary-analogy">
                 Wedding version: Different rooms at the venue — the Main Hall vs. the cozy
                 VIP Bridal Suite!
-              </div>
-            </article>
-
-            <article class="glossary-card" data-cat="site">
-              <div class="glossary-top">
-                <span class="glossary-emoji" aria-hidden="true">💌</span>
-                <span class="pill pill-sage">Our Site</span>
-              </div>
-              <h3 class="glossary-term">PR (Pull Request)</h3>
-              <p class="glossary-def">
-                A polite "hey Phil, want to review these edits before we put them on
-                <code>main</code>?" envelope on GitHub. You don't even need one for normal
-                tweaks — pushing straight to <code>main</code> is totally fine!
-              </p>
-              <div class="glossary-analogy">
-                Wedding version: Texting Phil two fabric swatches and asking "which one do
-                you like better?" before buying.
               </div>
             </article>
           </div>
