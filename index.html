@@ -1,0 +1,1542 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vibe Coding Our Wedding Site — A Little Handbook for Mary</title>
+    <meta
+      name="description"
+      content="A warm, step-by-step, jargon-free guide to vibe coding our wedding website and /secret planning hub in Codex."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=JetBrains+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page-backdrop" aria-hidden="true"></div>
+
+    <!-- Sticky Editorial Navigation -->
+    <header class="site-header">
+      <div class="container nav-inner">
+        <a href="#top" class="brand">
+          <span class="brand-mark" aria-hidden="true">M</span>
+          <span>Vibe Coding Handbook</span>
+        </a>
+        <nav class="nav-links" aria-label="Guide sections">
+          <a class="nav-link" href="#ready">Ready to Go</a>
+          <a class="nav-link" href="#steps">5-Step Guide</a>
+          <a class="nav-link" href="#skill">Your Skill</a>
+          <a class="nav-link" href="#prompts">Prompt Ideas</a>
+          <a class="nav-link" href="#site-map">Site Map</a>
+          <a class="nav-link" href="#stuck">Stuck? Ask AI</a>
+          <a class="nav-link" href="#glossary">Glossary</a>
+        </nav>
+      </div>
+      <div class="reading-progress" id="readingProgress" aria-hidden="true"></div>
+    </header>
+
+    <main id="top">
+      <!-- =================================================================
+           HERO
+           ================================================================= -->
+      <section class="hero">
+        <div class="container">
+          <div class="hero-inner">
+            <div class="hero-badge">
+              <span>✦</span>
+              <span>For Mary · Philips &amp; Mary's Wedding Site</span>
+              <span>✦</span>
+            </div>
+
+            <h1 class="hero-title">
+              <em>Vibe Coding</em> Our Wedding Website
+            </h1>
+
+            <p class="hero-subtitle">
+              Zero coding background required. If you can describe what you want in plain
+              English, you can tweak our public wedding pages and customize our
+              <code>/secret</code> planning hub right from Codex on your laptop.
+            </p>
+
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#steps">
+                <span>Start the 5-Step Guide</span>
+                <span aria-hidden="true">↓</span>
+              </a>
+              <a class="btn btn-secondary" href="#skill">
+                <span>Grab Your Codex Skill ✨</span>
+              </a>
+            </div>
+
+            <div class="reassurance-strip">
+              <div class="reassurance-icon" aria-hidden="true">♡</div>
+              <div>
+                <strong>Deep breath — you literally cannot break the site permanently.</strong>
+                Every single edit is saved in Git history, so Phil can rewind anything in 10
+                seconds. Experiment freely and have fun!
+              </div>
+            </div>
+          </div>
+
+          <!-- Visual Big-Picture Flow Diagram -->
+          <div class="big-picture-card reveal">
+            <div class="big-picture-header">
+              <div>
+                <span class="eyebrow">
+                  <span class="eyebrow-dot"></span>
+                  The 30-Second Big Picture
+                </span>
+                <h2>How an idea in your head becomes live on our site</h2>
+              </div>
+              <a
+                class="pill pill-blue"
+                href="https://github.com/yourguyphil/wedding-site"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span>github.com/yourguyphil/wedding-site</span>
+                <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+
+            <div class="flow-grid">
+              <div class="flow-node">
+                <div class="flow-step-num pink">1</div>
+                <h3>Open on <code>main</code></h3>
+                <p>
+                  Open our <code>wedding-site</code> folder in Codex and make sure you're on
+                  the <code>main</code> branch.
+                </p>
+              </div>
+              <div class="flow-node">
+                <div class="flow-step-num lavender">2</div>
+                <h3>Prompt in English</h3>
+                <p>
+                  Tell Codex what you want changed — like texting a super-fast designer who
+                  also writes code.
+                </p>
+              </div>
+              <div class="flow-node">
+                <div class="flow-step-num blue">3</div>
+                <h3>Pick Default Solution</h3>
+                <p>
+                  Skim Codex's plain-English summary, pick the default solution, and ask for
+                  tweaks if needed.
+                </p>
+              </div>
+              <div class="flow-node">
+                <div class="flow-step-num ink">4</div>
+                <h3>Commit &amp; Push ✨</h3>
+                <p>
+                  Push to <code>main</code> — that automatically triggers a live production
+                  build in ~1–2 minutes!
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =================================================================
+           SECTION 01: ALREADY SET UP ON YOUR LAPTOP
+           ================================================================= -->
+      <section class="section section-ivory" id="ready">
+        <div class="container">
+          <div class="section-head reveal">
+            <span class="eyebrow">
+              <span class="eyebrow-dot blue"></span>
+              Chapter 01 · Good News First
+            </span>
+            <h2 class="section-title">Your laptop is <em>already</em> set up!</h2>
+            <p class="section-lead">
+              Phil already did all the nerdy setup work for you. You don't need to install
+              anything, clone anything, or fight with passwords — just open Codex and go.
+            </p>
+          </div>
+
+          <div class="ready-grid">
+            <article class="ready-card reveal">
+              <div class="ready-card-top">
+                <div class="ready-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z" />
+                  </svg>
+                </div>
+                <span class="pill pill-sage">Ready ✓</span>
+              </div>
+              <h3>Repo Pulled Down</h3>
+              <p>
+                The <code>wedding-site</code> project folder is already sitting on your
+                laptop, connected to <code>yourguyphil/wedding-site</code> on GitHub.
+              </p>
+            </article>
+
+            <article class="ready-card reveal">
+              <div class="ready-card-top">
+                <div class="ready-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="18" cy="18" r="3" />
+                    <circle cx="6" cy="6" r="3" />
+                    <path d="M6 21V9a9 9 0 0 0 9 9" />
+                  </svg>
+                </div>
+                <span class="pill pill-sage">Ready ✓</span>
+              </div>
+              <h3>Git Configured</h3>
+              <p>
+                Git is already wired up so you (or Codex!) can save snapshots and push
+                changes straight to GitHub without wrestling with login tokens.
+              </p>
+            </article>
+
+            <article class="ready-card reveal">
+              <div class="ready-card-top">
+                <div class="ready-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 3l1.9 5.8a2 2 0 0 0 1.3 1.3L21 12l-5.8 1.9a2 2 0 0 0-1.3 1.3L12 21l-1.9-5.8a2 2 0 0 0-1.3-1.3L3 12l5.8-1.9a2 2 0 0 0 1.3-1.3L12 3z" />
+                  </svg>
+                </div>
+                <span class="pill pill-pink">Paste Skill Once</span>
+              </div>
+              <h3>Codex Installed</h3>
+              <p>
+                Codex is installed and waiting! Just paste your custom
+                <a href="#skill" style="text-decoration: underline; text-underline-offset: 3px;">Wedding Site Skill</a>
+                into Codex so it knows our exact aesthetic and safety rules.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- =================================================================
+           SECTION 02: THE 5-STEP ILLUSTRATED WORKFLOW
+           ================================================================= -->
+      <section class="section" id="steps">
+        <div class="container">
+          <div class="section-head reveal">
+            <span class="eyebrow">
+              <span class="eyebrow-dot"></span>
+              Chapter 02 · Step-by-Step Walkthrough
+            </span>
+            <h2 class="section-title">
+              Your 5-step <em>vibe coding</em> loop
+            </h2>
+            <p class="section-lead">
+              Every edit you make — from adding a drink to our <code>/secret</code> menu to
+              polishing a paragraph on Our Story — follows these exact five steps. Check
+              them off as you do your first edit!
+            </p>
+          </div>
+
+          <!-- Interactive First-Edit Progress Tracker -->
+          <div class="quest-bar reveal">
+            <div class="quest-meta">
+              <span class="pill pill-lavender">Your First Edit Checklist</span>
+              <div class="quest-progress-track" aria-hidden="true">
+                <div class="quest-progress-fill" id="questProgressFill"></div>
+              </div>
+              <span class="quest-count" id="questCount">0 / 5 steps done</span>
+            </div>
+            <button type="button" class="btn btn-soft" id="resetQuestBtn">
+              Reset checklist
+            </button>
+          </div>
+
+          <div class="steps-stack">
+            <!-- STEP 1 -->
+            <article class="step-card reveal" data-step="1">
+              <div class="step-content">
+                <div class="step-top-row">
+                  <span class="step-num-badge">Step 01 of 05</span>
+                  <button type="button" class="step-check-btn" data-step-toggle="1" aria-pressed="false">
+                    <span class="step-check-box" aria-hidden="true"></span>
+                    <span class="step-check-label">Mark done</span>
+                  </button>
+                </div>
+                <h3>Open Codex &amp; point to <code>main</code></h3>
+                <p>
+                  Open Codex on your laptop and select our local
+                  <code>wedding-site</code> project folder. Look at the branch selector and
+                  make sure it says <code>main</code>.
+                </p>
+                <ul class="step-bullets">
+                  <li>
+                    <strong>Branch check:</strong> Always start from <code>main</code> so
+                    your changes go straight to the real site.
+                  </li>
+                  <li>
+                    <strong>Quick sync habit:</strong> If Phil made edits recently, start by
+                    typing <em>"Pull the latest changes from <code>main</code> first!"</em>
+                    so you're editing the freshest version.
+                  </li>
+                </ul>
+                <div class="tip-note">
+                  <strong>Heads up on naming:</strong> Phil (and lots of developers)
+                  sometimes casually say <code>master</code> — in our wedding repo the
+                  official branch is named <code>main</code>. Same exact thing!
+                </div>
+              </div>
+
+              <!-- Annotated Illustration 1 -->
+              <div class="mockup" aria-label="Illustration of Codex pointing to wedding-site on the main branch">
+                <div class="mockup-bar">
+                  <div class="mockup-dots" aria-hidden="true">
+                    <span></span><span></span><span></span>
+                  </div>
+                  <div class="mockup-title">Codex · Local Workspace</div>
+                </div>
+                <div class="mockup-body">
+                  <div class="mock-row">
+                    <div class="mock-select">
+                      <span>📁</span>
+                      <span>wedding-site</span>
+                    </div>
+                    <div class="mock-select highlight">
+                      <span>⎇</span>
+                      <span><strong>main</strong></span>
+                      <span>▾</span>
+                    </div>
+                  </div>
+
+                  <div class="mock-callout">
+                    <span>👆</span>
+                    <span>Point here! Pick <strong>main</strong> (sometimes called master)</span>
+                  </div>
+
+                  <div class="mock-summary-box">
+                    <strong>Synced with github.com/yourguyphil/wedding-site</strong>
+                    Working tree clean · Ready for your first prompt ✨
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- STEP 2 -->
+            <article class="step-card reveal" data-step="2">
+              <div class="step-content">
+                <div class="step-top-row">
+                  <span class="step-num-badge">Step 02 of 05</span>
+                  <button type="button" class="step-check-btn" data-step-toggle="2" aria-pressed="false">
+                    <span class="step-check-box" aria-hidden="true"></span>
+                    <span class="step-check-label">Mark done</span>
+                  </button>
+                </div>
+                <h3>Prompt Codex in plain English</h3>
+                <p>
+                  Type what you want changed just like you'd explain it to a friend. You
+                  never need to know file names or code words — Codex will hunt down the
+                  right files for you!
+                </p>
+                <ul class="step-bullets">
+                  <li>
+                    <strong>Say WHICH page:</strong> e.g. <em>"On the <code>/secret</code>
+                    page under Reception Menu..."</em> or <em>"On the FAQ page..."</em>
+                  </li>
+                  <li>
+                    <strong>Say WHAT you want:</strong> e.g. <em>"...add Jasmine Milk Tea to
+                    the drink list and make the note warmer."</em>
+                  </li>
+                  <li>
+                    <strong>Say THE VIBE (optional):</strong> e.g. <em>"Keep it minimal and
+                    editorial like the rest of the site."</em>
+                  </li>
+                </ul>
+                <div class="tip-note pink">
+                  <strong>Pro move:</strong> Keep each prompt focused on
+                  <strong>one little change at a time</strong>. Small edits are super fast
+                  to review and super easy to undo!
+                </div>
+              </div>
+
+              <!-- Annotated Illustration 2 -->
+              <div class="mockup" aria-label="Illustration of typing a plain-English wedding prompt into Codex">
+                <div class="mockup-bar">
+                  <div class="mockup-dots" aria-hidden="true">
+                    <span></span><span></span><span></span>
+                  </div>
+                  <div class="mockup-title">Codex · New Task</div>
+                </div>
+                <div class="mockup-body">
+                  <div class="mock-row">
+                    <span class="pill pill-pink">✦ wedding-site-co-pilot skill active</span>
+                    <span class="pill">branch: main</span>
+                  </div>
+                  <div class="mock-composer">
+                    <div class="mock-composer-text">
+                      "Hey! On our <code>/secret</code> page under
+                      <strong>Reception Menu</strong>, can you add
+                      <em>Jasmine Milk Tea</em> under beverages and make the description
+                      sound warm and cozy? Keep our usual editorial style!"
+                    </div>
+                    <div class="mock-composer-footer">
+                      <span style="font-size: 0.74rem; color: var(--graphite);">
+                        Plain English is all you need ✨
+                      </span>
+                      <span class="mock-send-btn">
+                        <span>Send Prompt</span>
+                        <span>↑</span>
+                      </span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- STEP 3 -->
+            <article class="step-card reveal" data-step="3">
+              <div class="step-content">
+                <div class="step-top-row">
+                  <span class="step-num-badge">Step 03 of 05</span>
+                  <button type="button" class="step-check-btn" data-step-toggle="3" aria-pressed="false">
+                    <span class="step-check-box" aria-hidden="true"></span>
+                    <span class="step-check-label">Mark done</span>
+                  </button>
+                </div>
+                <h3>Review &amp; default choose the solution</h3>
+                <p>
+                  Give Codex 30–60 seconds to read the files, make the edit, and run a quick
+                  safety check. When it finishes, you'll see a plain-English summary and a
+                  preview of the changes.
+                </p>
+                <ul class="step-bullets">
+                  <li>
+                    <strong>Default choose solution:</strong> If Codex presents a solution
+                    (or multiple options), pick the <strong>default / top solution</strong>
+                    unless another one clearly sounds better to you.
+                  </li>
+                  <li>
+                    <strong>Ignore scary-looking code lines:</strong> Green lines
+                    (<code>+</code>) are what Codex added; red lines (<code>-</code>) are
+                    what it removed — just like Track Changes in Google Docs!
+                  </li>
+                  <li>
+                    <strong>Want a tiny tweak?</strong> Reply right in the same chat:
+                    <em>"Make the heading slightly smaller"</em> or <em>"Change the wording
+                    to..."</em> until it feels just right!
+                  </li>
+                </ul>
+              </div>
+
+              <!-- Annotated Illustration 3 -->
+              <div class="mockup" aria-label="Illustration of Codex summary, diff preview, and choosing the default solution">
+                <div class="mockup-bar">
+                  <div class="mockup-dots" aria-hidden="true">
+                    <span></span><span></span><span></span>
+                  </div>
+                  <div class="mockup-title">Codex · Solution Ready</div>
+                </div>
+                <div class="mockup-body">
+                  <div class="mock-summary-box">
+                    <strong>✓ Checks passed! Here's what I updated:</strong>
+                    Added <em>Jasmine Milk Tea</em> to the Reception Menu on
+                    <code>/secret</code> and kept your editorial styling intact.
+                  </div>
+
+                  <div class="mock-diff" aria-label="Example track-changes diff">
+                    <div class="mock-diff-line removed">
+                      - { name: "Sparkling Water" }
+                    </div>
+                    <div class="mock-diff-line added">
+                      + { name: "Sparkling Water" },
+                    </div>
+                    <div class="mock-diff-line added">
+                      + { name: "Jasmine Milk Tea", note: "Lightly floral &amp; cozy" }
+                    </div>
+                  </div>
+
+                  <div class="mock-solution-row">
+                    <span class="mock-sol-pill">
+                      <span>✓</span>
+                      <span>Choose Solution (Default)</span>
+                    </span>
+                    <span class="mock-sol-alt">Ask for a follow-up tweak</span>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- STEP 4 -->
+            <article class="step-card reveal" data-step="4">
+              <div class="step-content">
+                <div class="step-top-row">
+                  <span class="step-num-badge">Step 04 of 05</span>
+                  <button type="button" class="step-check-btn" data-step-toggle="4" aria-pressed="false">
+                    <span class="step-check-box" aria-hidden="true"></span>
+                    <span class="step-check-label">Mark done</span>
+                  </button>
+                </div>
+                <h3>Commit &amp; push to <code>main</code></h3>
+                <p>
+                  Happy with the change? Time to save it and send it up to GitHub! You have
+                  two super easy ways to do this — pick whichever feels easiest in the
+                  moment:
+                </p>
+                <ul class="step-bullets">
+                  <li>
+                    <strong>Way A (Click the button):</strong> Click
+                    <strong>Commit &amp; Push</strong> in Codex (with a cute short note like
+                    <em>"Add Jasmine Milk Tea to /secret menu"</em>) targeting
+                    <code>main</code>.
+                  </li>
+                  <li>
+                    <strong>Way B (Even easier — just tell Codex!):</strong> Type
+                    <em>"Looks great! Please commit and push this to <code>main</code>."</em>
+                    and let Codex handle the Git commands for you!
+                  </li>
+                </ul>
+                <div class="tip-note blue">
+                  <strong>Remember:</strong> <em>Commit</em> = saving a named snapshot on
+                  your laptop. <em>Push</em> = uploading that snapshot to GitHub so the live
+                  website gets it!
+                </div>
+              </div>
+
+              <!-- Annotated Illustration 4 -->
+              <div class="mockup" aria-label="Illustration of committing and pushing changes to main">
+                <div class="mockup-bar">
+                  <div class="mockup-dots" aria-hidden="true">
+                    <span></span><span></span><span></span>
+                  </div>
+                  <div class="mockup-title">Git · Save &amp; Publish</div>
+                </div>
+                <div class="mockup-body">
+                  <div>
+                    <span class="mock-commit-label">Commit Message (short &amp; sweet)</span>
+                    <div class="mock-commit-input">
+                      Add Jasmine Milk Tea to /secret reception menu
+                    </div>
+                  </div>
+                  <div class="mock-row" style="font-size: 0.78rem; color: var(--graphite);">
+                    <span>Target branch: <code>main</code></span>
+                    <span>1 file changed</span>
+                  </div>
+                  <div class="mock-push-btn">
+                    <span>Commit &amp; Push to main</span>
+                    <span>↗</span>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- STEP 5 -->
+            <article class="step-card reveal" data-step="5">
+              <div class="step-content">
+                <div class="step-top-row">
+                  <span class="step-num-badge">Step 05 of 05</span>
+                  <button type="button" class="step-check-btn" data-step-toggle="5" aria-pressed="false">
+                    <span class="step-check-box" aria-hidden="true"></span>
+                    <span class="step-check-label">Mark done</span>
+                  </button>
+                </div>
+                <h3>Watch it auto-build live in prod! ✨</h3>
+                <p>
+                  The second your push lands on <code>main</code>, our hosting platform
+                  (Vercel) wakes up automatically, bakes the new version of the website, and
+                  publishes it live!
+                </p>
+                <ul class="step-bullets">
+                  <li>
+                    <strong>Grab a sip of water:</strong> The automatic build takes about
+                    <strong>1 to 2 minutes</strong>.
+                  </li>
+                  <li>
+                    <strong>Refresh the live site:</strong> Open our live wedding site (or
+                    <code>/secret</code>) and refresh! If you still see the old version, do a
+                    hard refresh (<code>Cmd + Shift + R</code> on Mac or
+                    <code>Ctrl + Shift + R</code> on Windows).
+                  </li>
+                  <li>
+                    <strong>Wait — didn't update?</strong> No stress! Just tell Codex
+                    <em>"My push didn't show up yet, can you check git status and make sure
+                    it pushed cleanly?"</em>
+                  </li>
+                </ul>
+              </div>
+
+              <!-- Annotated Illustration 5 -->
+              <div class="mockup" aria-label="Illustration of automatic Vercel production deployment after pushing to main">
+                <div class="mockup-bar">
+                  <div class="mockup-dots" aria-hidden="true">
+                    <span></span><span></span><span></span>
+                  </div>
+                  <div class="mockup-title">Production Build · Automatic</div>
+                </div>
+                <div class="mockup-body">
+                  <div class="pipeline">
+                    <div class="pipeline-stage">
+                      <div class="pipeline-left">
+                        <span class="status-dot"></span>
+                        <span>Pushed to GitHub (<code>main</code>)</span>
+                      </div>
+                      <span class="pipeline-time">0:00</span>
+                    </div>
+                    <div class="pipeline-stage">
+                      <div class="pipeline-left">
+                        <span class="status-dot"></span>
+                        <span>Vercel baking the site...</span>
+                      </div>
+                      <span class="pipeline-time">~1 min</span>
+                    </div>
+                    <div class="pipeline-stage live">
+                      <div class="pipeline-left">
+                        <span class="status-dot pulse"></span>
+                        <span>Live in Prod! Refresh &amp; admire ✨</span>
+                      </div>
+                      <span class="pipeline-time">Ready ✓</span>
+                    </div>
+                  </div>
+                  <div class="mock-callout blue">
+                    <span>💡</span>
+                    <span>Pushing to <strong>main</strong> always triggers a fresh prod build automatically!</span>
+                  </div>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Celebration Banner when all 5 steps are checked -->
+          <div class="quest-celebration" id="questCelebration" role="status" aria-live="polite">
+            <h3>You officially shipped code to prod! 🥂✨</h3>
+            <p>
+              Look at you, Creative Director &amp; Vibe Coder! You just updated our live
+              wedding website like a pro.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- =================================================================
+           SECTION 03: COPY-PASTE CODEX SKILL
+           ================================================================= -->
+      <section class="section section-ivory" id="skill">
+        <div class="container">
+          <div class="section-head reveal">
+            <span class="eyebrow">
+              <span class="eyebrow-dot lavender"></span>
+              Chapter 03 · Your Secret Weapon
+            </span>
+            <h2 class="section-title">
+              Your copy-paste <em>Codex Skill</em>
+            </h2>
+            <p class="section-lead">
+              A "Skill" is a little cheat-sheet of taste and house rules you hand to Codex.
+              It teaches Codex to speak in plain English, match our wedding aesthetic, know
+              exactly where <code>/secret</code> lives, and stay away from Phil's backend
+              engine room.
+            </p>
+          </div>
+
+          <div class="skill-how-grid reveal">
+            <div class="skill-how-card">
+              <span class="pill pill-lavender">Best Option · Set Once</span>
+              <h4>Add it as a Codex Skill / Custom Instructions</h4>
+              <p>
+                In Codex, open your <strong>Skills</strong> (or
+                <strong>Custom Instructions</strong>) settings, create a new skill named
+                <code>wedding-site-co-pilot</code>, and paste the box below. Now Codex
+                remembers it automatically every time!
+              </p>
+            </div>
+            <div class="skill-how-card">
+              <span class="pill pill-pink">Quick Option · Anytime</span>
+              <h4>Or just paste it at the start of a chat</h4>
+              <p>
+                Don't want to hunt for settings? No problem at all! Click
+                <strong>Copy Skill</strong> below, paste it as your very first message in a
+                Codex chat, and then type what you want edited right underneath.
+              </p>
+            </div>
+          </div>
+
+          <div class="skill-window reveal">
+            <div class="skill-window-header">
+              <div class="skill-file-meta">
+                <div class="mockup-dots" aria-hidden="true">
+                  <span></span><span></span><span></span>
+                </div>
+                <span class="skill-filename">SKILL.md</span>
+                <span class="skill-tag">Tailored for yourguyphil/wedding-site</span>
+              </div>
+              <div class="skill-actions">
+                <button type="button" class="btn btn-paper" id="copySkillBtn">
+                  <span>Copy Skill ✨</span>
+                </button>
+                <button type="button" class="btn btn-ghost-light" id="downloadSkillBtn">
+                  <span>Download SKILL.md ↓</span>
+                </button>
+              </div>
+            </div>
+            <div class="skill-code-wrap">
+              <pre class="skill-pre" id="skillCode">---
+name: wedding-site-co-pilot
+description: Friendly, jargon-free assistant for making safe content, design, and /secret planning tweaks to Philips &amp; Mary's wedding website (yourguyphil/wedding-site).
+---
+
+# Wedding Site Co-Pilot (for Mary)
+
+You are helping **Mary** make content updates, visual tweaks, and `/secret` wedding planning edits on Philips &amp; Mary's wedding website (`https://github.com/yourguyphil/wedding-site`). Philips is the main developer, and Mary does not come from a technical background. Her laptop already has this repo, Git, and Codex set up.
+
+## Communication Style
+- Be warm, encouraging, patient, and **100% jargon-free**.
+- Never assume Mary knows Git, terminal commands, React, or CSS terms. If you mention a technical concept, explain it in one friendly plain-English sentence.
+- If Mary seems stuck, confused, or pastes an error message, reassure her that nothing is broken forever, explain what happened simply, and offer to fix it directly.
+- If a request is slightly ambiguous, make the most thoughtful default choice and briefly mention what you chose (and that you can easily adjust it).
+
+## Git &amp; Publishing Workflow (Local Laptop)
+- Our production branch is **`main`** (sometimes referred to as `master`).
+- Before starting edits in a new session, check that we are on `main` and up to date with `origin/main` (if clean, run `git pull --ff-only` so Philips's latest changes are included).
+- If Mary asks you to commit and push, write a clear, friendly commit message, verify `bun run check` passes, and push to `origin main` (which automatically triggers the production build on Vercel).
+- Never force-push (`git push --force`) or delete history.
+
+## Tech Stack &amp; Aesthetic Guardrails
+- **Stack**: Next.js 15 (App Router), React 19, Tailwind CSS v4, shadcn/ui, TypeScript, Bun.
+- **Visual Identity** (preserve this modern editorial aesthetic):
+  - Fonts: `Cormorant Garamond` (editorial serif headings &amp; italic accents) and `Manrope` (clean sans-serif body).
+  - Palette tokens in `src/styles/globals.css`:
+    - Paper `#fffefc`, Ivory `#f7f3ed`, Muted `#f2eee7`, Border `#e3dfd6`
+    - Ink `#0b0b0c`, Graphite `#55545a`
+    - Soft accents: Tea Pink `#e6c1cd`, Lavender `#cfc6e6`, Tea Blue `#7e95b8`
+- Keep edits clean, responsive on both mobile and desktop, and visually cohesive with the rest of the site.
+
+## Repo Map (Where Safe Edits Live)
+- **`/secret` Wedding Planning Hub** (favorite place to edit!):
+  - `src/app/secret/page.tsx` — main planning hub landing page
+  - `src/app/secret/_details/content.ts` — planning details (`tea-menu`, `reception-menu`, `swag-and-decor`, `outfits`, `reception-schedule`)
+  - `src/app/secret/_details/views.tsx` &amp; `src/app/secret/_details/details.module.css` — layout and styling of planning detail views
+  - Always keep `robots: { index: false, follow: false }` on `/secret` pages so planning notes stay private from search engines.
+- **Public Wedding Pages &amp; Shared Copy**:
+  - `src/content/wedding.ts`, `src/content/photos.ts`, `src/content/toons.ts`
+  - `src/app/(public)/our-story/page.tsx`, `faq/page.tsx`, `travel/page.tsx`, `schedule/page.tsx`, `wedding-party/page.tsx`, `gallery/page.tsx`
+  - `src/app/save-the-date/page.tsx`
+
+## Safety Rules (Do NOT Touch Unless Explicitly Asked)
+- **Do NOT modify** `prisma/`, `src/server/`, `src/app/api/`, `src/app/admin/`, `src/app/secret/_access/`, `src/app/secret/access/`, or any `.env*` files unless Mary explicitly says Philips asked for that change.
+- **Do NOT add new packages** to `package.json` unless truly necessary (prefer existing Tailwind utilities and `lucide-react` icons).
+- **Never commit** secrets, passwords, API keys, or `.env` files.
+- Keep diffs minimal and focused strictly on what Mary asked for.
+
+## Before You Finish Every Edit
+1. Run `bun run check` (lint + TypeScript typecheck) to verify the production Vercel build will pass cleanly. If anything fails, fix it before presenting the solution.
+2. End your response with a warm, easy-to-read 3-bullet recap:
+   - **What I changed:** Plain-English summary of the edits.
+   - **Where to see it:** Exact page path (for example, `/secret` or `/our-story`).
+   - **Ready to push to `main`?** Confirm that checks passed and it is safe to commit &amp; push (remembering that pushing to `main` automatically deploys to production on Vercel in ~1–2 minutes).</pre>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =================================================================
+           SECTION 04: COPY-PASTE PROMPT RECIPES
+           ================================================================= -->
+      <section class="section" id="prompts">
+        <div class="container">
+          <div class="section-head reveal">
+            <span class="eyebrow">
+              <span class="eyebrow-dot"></span>
+              Chapter 04 · Inspiration &amp; Recipes
+            </span>
+            <h2 class="section-title">
+              Ready-to-paste <em>prompt ideas</em>
+            </h2>
+            <p class="section-lead">
+              Not sure how to phrase a request? Click any category below, copy a starter
+              prompt, swap in your own details, and paste it straight into Codex!
+            </p>
+          </div>
+
+          <div class="tabs-bar reveal" role="tablist" aria-label="Prompt recipe categories">
+            <button type="button" class="tab-btn active" role="tab" aria-selected="true" data-prompt-tab="secret">
+              ✨ /secret Planning Hub
+            </button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-prompt-tab="copy">
+              🖋️ Copy &amp; Text Tweaks
+            </button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-prompt-tab="style">
+              🎨 Aesthetic &amp; Layout
+            </button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-prompt-tab="git">
+              🚀 Sync, Push &amp; Undo
+            </button>
+          </div>
+
+          <div class="prompts-grid">
+            <!-- /secret prompts -->
+            <article class="prompt-card" data-prompt-cat="secret">
+              <div>
+                <div class="prompt-card-head">
+                  <h3>Update a /secret menu</h3>
+                  <span class="pill pill-pink">/secret</span>
+                </div>
+                <p class="prompt-when">Great for tweaking Tea Menu or Reception Menu items</p>
+              </div>
+              <div class="prompt-quote">
+                On our /secret page under the Reception Menu details, please add "[Dish or Drink Name]" with the note "[short description]" and double-check that it looks clean on mobile and print view.
+              </div>
+              <div class="prompt-card-foot">
+                <span style="font-size: 0.78rem; color: var(--graphite);">Edits <code>_details/content.ts</code></span>
+                <button type="button" class="btn btn-soft copy-prompt-btn">Copy prompt</button>
+              </div>
+            </article>
+
+            <article class="prompt-card" data-prompt-cat="secret">
+              <div>
+                <div class="prompt-card-head">
+                  <h3>Tweak Outfits or Swag &amp; Decor</h3>
+                  <span class="pill pill-pink">/secret</span>
+                </div>
+                <p class="prompt-when">Keep our planning notes fresh as decisions lock in</p>
+              </div>
+              <div class="prompt-quote">
+                On our /secret planning hub, open the Swag &amp; Decor (or Outfits) section and update [item name] to say "[new note or color palette]". Keep the same editorial layout and tell me in plain English what you changed.
+              </div>
+              <div class="prompt-card-foot">
+                <span style="font-size: 0.78rem; color: var(--graphite);">Safe planning tweak</span>
+                <button type="button" class="btn btn-soft copy-prompt-btn">Copy prompt</button>
+              </div>
+            </article>
+
+            <article class="prompt-card" data-prompt-cat="secret">
+              <div>
+                <div class="prompt-card-head">
+                  <h3>Adjust the Reception Schedule</h3>
+                  <span class="pill pill-pink">/secret</span>
+                </div>
+                <p class="prompt-when">Shift a timeline slot or add a vendor reminder</p>
+              </div>
+              <div class="prompt-quote">
+                In the /secret Reception Schedule page, shift "[Event Name]" to [new time] and add a little reminder note: "[note for us/coordinators]". Make sure everything stays in chronological order!
+              </div>
+              <div class="prompt-card-foot">
+                <span style="font-size: 0.78rem; color: var(--graphite);">Timeline update</span>
+                <button type="button" class="btn btn-soft copy-prompt-btn">Copy prompt</button>
+              </div>
+            </article>
+
+            <article class="prompt-card" data-prompt-cat="secret">
+              <div>
+                <div class="prompt-card-head">
+                  <h3>Add a new card to /secret</h3>
+                  <span class="pill pill-pink">/secret</span>
+                </div>
+                <p class="prompt-when">Want a brand-new planning checklist or note block?</p>
+              </div>
+              <div class="prompt-quote">
+                On the /secret planning hub page, add a clean new planning section called "[Section Title]" with these bullet points: [paste your bullets]. Match the exact editorial style and keep /secret hidden from search engines.
+              </div>
+              <div class="prompt-card-foot">
+                <span style="font-size: 0.78rem; color: var(--graphite);">Preserves privacy rules</span>
+                <button type="button" class="btn btn-soft copy-prompt-btn">Copy prompt</button>
+              </div>
+            </article>
+
+            <!-- Copy prompts -->
+            <article class="prompt-card" data-prompt-cat="copy" hidden>
+              <div>
+                <div class="prompt-card-head">
+                  <h3>Add a new FAQ question</h3>
+                  <span class="pill pill-blue">/faq</span>
+                </div>
+                <p class="prompt-when">When guests text you a question worth putting on the site</p>
+              </div>
+              <div class="prompt-quote">
+                On our public FAQ page, add a new question: "[Question guests are asking]" with the answer: "[Your friendly answer]". Keep the tone warm and concise like the other FAQs.
+              </div>
+              <div class="prompt-card-foot">
+                <span style="font-size: 0.78rem; color: var(--graphite);">Public FAQ page</span>
+                <button type="button" class="btn btn-soft copy-prompt-btn">Copy prompt</button>
+              </div>
+            </article>
+
+            <article class="prompt-card" data-prompt-cat="copy" hidden>
+              <div>
+                <div class="prompt-card-head">
+                  <h3>Polish Our Story or Travel tips</h3>
+                  <span class="pill pill-blue">Public Pages</span>
+                </div>
+                <p class="prompt-when">Refresh wording, hotel recs, or restaurant favorites</p>
+              </div>
+              <div class="prompt-quote">
+                On the Travel (or Our Story) page, find where it mentions "[current text]" and update it to say "[new wording]". Don't change any other layout or sections.
+              </div>
+              <div class="prompt-card-foot">
+                <span style="font-size: 0.78rem; color: var(--graphite);">Targeted copy edit</span>
+                <button type="button" class="btn btn-soft copy-prompt-btn">Copy prompt</button>
+              </div>
+            </article>
+
+            <article class="prompt-card" data-prompt-cat="copy" hidden>
+              <div>
+                <div class="prompt-card-head">
+                  <h3>Update Wedding Party bios</h3>
+                  <span class="pill pill-blue">/wedding-party</span>
+                </div>
+                <p class="prompt-when">Tweak a bridesmaid or groomsman blurb</p>
+              </div>
+              <div class="prompt-quote">
+                On the Wedding Party page, update [Person's Name]'s bio to read: "[new sweet bio]". Keep the same card spacing and font sizes.
+              </div>
+              <div class="prompt-card-foot">
+                <span style="font-size: 0.78rem; color: var(--graphite);">Quick text swap</span>
+                <button type="button" class="btn btn-soft copy-prompt-btn">Copy prompt</button>
+              </div>
+            </article>
+
+            <article class="prompt-card" data-prompt-cat="copy" hidden>
+              <div>
+                <div class="prompt-card-head">
+                  <h3>Proofread a page for typos</h3>
+                  <span class="pill pill-blue">Polish</span>
+                </div>
+                <p class="prompt-when">Let Codex be your copy editor before sending invites!</p>
+              </div>
+              <div class="prompt-quote">
+                Read through our /secret planning pages (or /faq and /travel) and list any typos, awkward phrasing, or inconsistent capitalization — don't edit anything yet until I say which ones to fix!
+              </div>
+              <div class="prompt-card-foot">
+                <span style="font-size: 0.78rem; color: var(--graphite);">Review-first prompt</span>
+                <button type="button" class="btn btn-soft copy-prompt-btn">Copy prompt</button>
+              </div>
+            </article>
+
+            <!-- Style prompts -->
+            <article class="prompt-card" data-prompt-cat="style" hidden>
+              <div>
+                <div class="prompt-card-head">
+                  <h3>Soften spacing or typography</h3>
+                  <span class="pill pill-lavender">Design</span>
+                </div>
+                <p class="prompt-when">When something feels a little cramped or too loud</p>
+              </div>
+              <div class="prompt-quote">
+                On the [page name] page, give the [section name] a bit more breathing room and make the subtitle look softer and more editorial using our existing Cormorant Garamond + ivory/graphite theme tokens.
+              </div>
+              <div class="prompt-card-foot">
+                <span style="font-size: 0.78rem; color: var(--graphite);">Matches theme tokens</span>
+                <button type="button" class="btn btn-soft copy-prompt-btn">Copy prompt</button>
+              </div>
+            </article>
+
+            <article class="prompt-card" data-prompt-cat="style" hidden>
+              <div>
+                <div class="prompt-card-head">
+                  <h3>Add a subtle pastel accent</h3>
+                  <span class="pill pill-lavender">Palette</span>
+                </div>
+                <p class="prompt-when">Use our signature tea-pink, lavender, or tea-blue touches</p>
+              </div>
+              <div class="prompt-quote">
+                On the /secret page, add a delicate soft tea-pink or lavender accent badge to highlight [section/status] so it's easy to spot at a glance, while keeping the overall modern black-and-white editorial look.
+              </div>
+              <div class="prompt-card-foot">
+                <span style="font-size: 0.78rem; color: var(--graphite);">On-brand accents</span>
+                <button type="button" class="btn btn-soft copy-prompt-btn">Copy prompt</button>
+              </div>
+            </article>
+
+            <article class="prompt-card" data-prompt-cat="style" hidden>
+              <div>
+                <div class="prompt-card-head">
+                  <h3>Make a section look better on phones</h3>
+                  <span class="pill pill-lavender">Mobile</span>
+                </div>
+                <p class="prompt-when">If something looks slightly squished on iPhone</p>
+              </div>
+              <div class="prompt-quote">
+                Check how [page name] looks on a narrow phone screen. Improve the mobile spacing and text wrapping so nothing overlaps or cuts off, without changing how it looks on desktop.
+              </div>
+              <div class="prompt-card-foot">
+                <span style="font-size: 0.78rem; color: var(--graphite);">Responsive polish</span>
+                <button type="button" class="btn btn-soft copy-prompt-btn">Copy prompt</button>
+              </div>
+            </article>
+
+            <article class="prompt-card" data-prompt-cat="style" hidden>
+              <div>
+                <div class="prompt-card-head">
+                  <h3>Make /secret nicer to print</h3>
+                  <span class="pill pill-lavender">Print View</span>
+                </div>
+                <p class="prompt-when">Handing a clean printed schedule or menu to vendors</p>
+              </div>
+              <div class="prompt-quote">
+                Check the print styling for our /secret detail pages so that when we hit Print, the margins and headings look crisp on regular paper with no awkward page breaks.
+              </div>
+              <div class="prompt-card-foot">
+                <span style="font-size: 0.78rem; color: var(--graphite);">Vendor-ready prints</span>
+                <button type="button" class="btn btn-soft copy-prompt-btn">Copy prompt</button>
+              </div>
+            </article>
+
+            <!-- Git prompts -->
+            <article class="prompt-card" data-prompt-cat="git" hidden>
+              <div>
+                <div class="prompt-card-head">
+                  <h3>Start fresh with Phil's latest updates</h3>
+                  <span class="pill pill-sage">Start of Session</span>
+                </div>
+                <p class="prompt-when">Great first prompt before making edits on a new day</p>
+              </div>
+              <div class="prompt-quote">
+                Before we make any changes, please check that we're on the main branch and pull the latest changes from GitHub so I have Phil's newest updates!
+              </div>
+              <div class="prompt-card-foot">
+                <span style="font-size: 0.78rem; color: var(--graphite);">Prevents conflicts</span>
+                <button type="button" class="btn btn-soft copy-prompt-btn">Copy prompt</button>
+              </div>
+            </article>
+
+            <article class="prompt-card" data-prompt-cat="git" hidden>
+              <div>
+                <div class="prompt-card-head">
+                  <h3>Commit &amp; push it live for me</h3>
+                  <span class="pill pill-sage">Publish</span>
+                </div>
+                <p class="prompt-when">When you're happy with the change and ready for prod</p>
+              </div>
+              <div class="prompt-quote">
+                This looks great! Please run the safety check, commit these changes with a clear message, and push them to main so the live site updates.
+              </div>
+              <div class="prompt-card-foot">
+                <span style="font-size: 0.78rem; color: var(--graphite);">Triggers prod build</span>
+                <button type="button" class="btn btn-soft copy-prompt-btn">Copy prompt</button>
+              </div>
+            </article>
+
+            <article class="prompt-card" data-prompt-cat="git" hidden>
+              <div>
+                <div class="prompt-card-head">
+                  <h3>Preview locally first</h3>
+                  <span class="pill pill-sage">Optional Preview</span>
+                </div>
+                <p class="prompt-when">Want to peek at a visual tweak before pushing live?</p>
+              </div>
+              <div class="prompt-quote">
+                Can you start the local preview server so I can open the site in my browser and see how this looks before we push it to main?
+              </div>
+              <div class="prompt-card-foot">
+                <span style="font-size: 0.78rem; color: var(--graphite);">Opens on localhost</span>
+                <button type="button" class="btn btn-soft copy-prompt-btn">Copy prompt</button>
+              </div>
+            </article>
+
+            <article class="prompt-card" data-prompt-cat="git" hidden>
+              <div>
+                <div class="prompt-card-head">
+                  <h3>Oops — undo my last change!</h3>
+                  <span class="pill pill-pink">Time Machine</span>
+                </div>
+                <p class="prompt-when">Changed your mind? Rewind in seconds</p>
+              </div>
+              <div class="prompt-quote">
+                Actually, I changed my mind! Please undo the edit we just made and restore everything back to how it was before, then explain in plain English that we're back to clean.
+              </div>
+              <div class="prompt-card-foot">
+                <span style="font-size: 0.78rem; color: var(--graphite);">Zero-stress undo</span>
+                <button type="button" class="btn btn-soft copy-prompt-btn">Copy prompt</button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- =================================================================
+           SECTION 05: SAFE-TO-PLAY SITE MAP
+           ================================================================= -->
+      <section class="section section-ivory" id="site-map">
+        <div class="container">
+          <div class="section-head reveal">
+            <span class="eyebrow">
+              <span class="eyebrow-dot blue"></span>
+              Chapter 05 · Floor Plan of the Repo
+            </span>
+            <h2 class="section-title">
+              Where to <em>play freely</em> vs. Phil's engine room
+            </h2>
+            <p class="section-lead">
+              You don't need to memorize folder names — your Codex Skill already knows this
+              map! Here's a quick cozy overview so you know what's your playground.
+            </p>
+          </div>
+
+          <div class="zones-grid">
+            <article class="zone-card zone-green reveal">
+              <span class="pill pill-sage">Play Freely ✨</span>
+              <h3>Your Creative Studio</h3>
+              <p>
+                Tweak, polish, add notes, and experiment here anytime! Everything here is
+                safe and super easy to update.
+              </p>
+              <ul class="zone-list">
+                <li>
+                  <strong><code>/secret</code> Wedding Planning Hub</strong>
+                  Tea Menu, Reception Menu, Swag &amp; Decor, Outfits, Reception Schedule,
+                  and planning notes.
+                </li>
+                <li>
+                  <strong>Public Copy &amp; Pages</strong>
+                  Our Story, FAQ, Travel, Schedule, Wedding Party, Save the Date.
+                </li>
+                <li>
+                  <strong>Visual Polish</strong>
+                  Spacing, wording, subtle tea-pink / lavender / tea-blue accents, and
+                  mobile cleanliness.
+                </li>
+              </ul>
+            </article>
+
+            <article class="zone-card zone-yellow reveal">
+              <span class="pill pill-lavender">Ask Phil First 💛</span>
+              <h3>Shared Spaces</h3>
+              <p>
+                Totally doable, just send Phil a quick text first so it lines up with the
+                database or admin dashboard.
+              </p>
+              <ul class="zone-list">
+                <li>
+                  <strong>RSVP Form Questions</strong>
+                  Adding new fields to RSVP touches how responses get saved in the database.
+                </li>
+                <li>
+                  <strong>Photo Gallery &amp; Uploads</strong>
+                  Gallery images live in Azure storage and connect to the admin panel.
+                </li>
+                <li>
+                  <strong>New Top-Level Nav Links</strong>
+                  Quick check so desktop &amp; mobile menus stay balanced.
+                </li>
+              </ul>
+            </article>
+
+            <article class="zone-card zone-red reveal">
+              <span class="pill pill-pink">Phil's Engine Room 🔒</span>
+              <h3>Hands-Off Plumbing</h3>
+              <p>
+                Your Codex Skill tells Codex to never touch these automatically — keeping
+                logins, guest data, and privacy rock-solid.
+              </p>
+              <ul class="zone-list">
+                <li>
+                  <strong>Database (<code>prisma/</code>)</strong>
+                  Where guest lists, seating, and RSVPs are stored.
+                </li>
+                <li>
+                  <strong>Auth &amp; <code>/secret</code> Access Gate</strong>
+                  Keeps the admin panel and <code>/secret</code> page private.
+                </li>
+                <li>
+                  <strong>Secret Keys (<code>.env</code>)</strong>
+                  Private passwords &amp; API keys that must never be pushed to GitHub.
+                </li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- =================================================================
+           SECTION 06: GOLDEN RULE — STUCK? ASK THE AI!
+           ================================================================= -->
+      <section class="section" id="stuck">
+        <div class="container">
+          <div class="golden-card reveal">
+            <div class="golden-top">
+              <div>
+                <span class="eyebrow">
+                  <span class="eyebrow-dot"></span>
+                  Chapter 06 · The Golden Rule
+                </span>
+                <h2 class="golden-title">
+                  Ever feel stuck? <em>Just ask the AI!</em>
+                </h2>
+                <p class="golden-lead">
+                  Seriously — there is <strong>no such thing as a silly question</strong>
+                  with Codex. You never need to Google scary red text or guess what a button
+                  means. Copy-paste any weird message straight into Codex (or describe what
+                  looks funny) and ask it to explain or fix it for you!
+                </p>
+              </div>
+
+              <!-- Cute Illustrated Chat -->
+              <div class="chat-illustration" aria-label="Example conversation asking Codex for help when stuck">
+                <div class="chat-bubble mary">
+                  <span class="chat-sender">Mary</span>
+                  Wait I pushed a tweak and saw a scary red message about a "merge conflict" 😭 what does that mean??
+                </div>
+                <div class="chat-bubble ai">
+                  <span class="chat-sender">Codex Co-Pilot</span>
+                  Totally normal &amp; nothing is broken! Phil just updated the same file while you were editing. Want me to safely combine both of your changes and push it for you?
+                </div>
+                <div class="chat-bubble mary">
+                  <span class="chat-sender">Mary</span>
+                  Yes please!! You're the best ✨
+                </div>
+              </div>
+            </div>
+
+            <div class="sos-grid">
+              <article class="sos-item">
+                <div>
+                  <div class="sos-situation">When you see a scary error message</div>
+                  <p class="sos-say">
+                    "I'm not technical and I got this error message: [paste error]. Please explain in one simple sentence what happened and fix it for me!"
+                  </p>
+                </div>
+                <div class="sos-footer">
+                  <span class="pill">Instant relief</span>
+                  <button type="button" class="btn btn-soft copy-sos-btn">Copy SOS</button>
+                </div>
+              </article>
+
+              <article class="sos-item">
+                <div>
+                  <div class="sos-situation">When you don't know what Codex just said</div>
+                  <p class="sos-say">
+                    "Can you re-explain what you just did in super simple, non-technical English? Also tell me if it's safe to push to main."
+                  </p>
+                </div>
+                <div class="sos-footer">
+                  <span class="pill">Jargon translator</span>
+                  <button type="button" class="btn btn-soft copy-sos-btn">Copy SOS</button>
+                </div>
+              </article>
+
+              <article class="sos-item">
+                <div>
+                  <div class="sos-situation">When something looks funky on the page</div>
+                  <p class="sos-say">
+                    "On the [page name] page, [describe what looks off]. Can you inspect it and give me 2 easy options to make it look cleaner?"
+                  </p>
+                </div>
+                <div class="sos-footer">
+                  <span class="pill">Design helper</span>
+                  <button type="button" class="btn btn-soft copy-sos-btn">Copy SOS</button>
+                </div>
+              </article>
+
+              <article class="sos-item">
+                <div>
+                  <div class="sos-situation">When you want a human lifeline</div>
+                  <p class="sos-say">
+                    Still feeling unsure or don't feel like wrestling with it? Take a quick
+                    screenshot and text Phil 💌 — he's your on-call lead developer (and
+                    fiancé) for life!
+                  </p>
+                </div>
+                <div class="sos-footer">
+                  <span class="pill pill-pink">VIP Support ♡</span>
+                  <span style="font-size: 0.78rem; color: var(--graphite);">Response time: fast</span>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =================================================================
+           SECTION 07: THE CUTE TECH GLOSSARY
+           ================================================================= -->
+      <section class="section section-ivory" id="glossary">
+        <div class="container">
+          <div class="section-head reveal">
+            <span class="eyebrow">
+              <span class="eyebrow-dot lavender"></span>
+              Chapter 07 · Cute Tech Glossary
+            </span>
+            <h2 class="section-title">
+              Tech words, <em>translated with love</em>
+            </h2>
+            <p class="section-lead">
+              You don't need to memorize any of these! Peek here whenever Phil or Codex
+              drops a mysterious word like "commit", "prod", or "branch".
+            </p>
+          </div>
+
+          <div class="glossary-controls reveal">
+            <div class="glossary-search-wrap">
+              <svg class="glossary-search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="11" cy="11" r="8" />
+                <line x1="21" y1="21" x2="16.65" y2="16.65" />
+              </svg>
+              <input
+                type="search"
+                id="glossarySearch"
+                class="glossary-search"
+                placeholder="Search a word (e.g. prod, branch, push)..."
+                aria-label="Search glossary terms"
+              />
+            </div>
+
+            <div class="glossary-filters" role="group" aria-label="Filter glossary by category">
+              <button type="button" class="filter-pill active" data-glossary-filter="all">All (14)</button>
+              <button type="button" class="filter-pill" data-glossary-filter="codex">Codex &amp; AI</button>
+              <button type="button" class="filter-pill" data-glossary-filter="git">Git &amp; GitHub</button>
+              <button type="button" class="filter-pill" data-glossary-filter="live">Going Live</button>
+              <button type="button" class="filter-pill" data-glossary-filter="site">Our Site</button>
+            </div>
+          </div>
+
+          <div class="glossary-grid" id="glossaryGrid">
+            <article class="glossary-card" data-cat="codex">
+              <div class="glossary-top">
+                <span class="glossary-emoji" aria-hidden="true">✨</span>
+                <span class="pill pill-pink">Codex &amp; AI</span>
+              </div>
+              <h3 class="glossary-term">Vibe Coding</h3>
+              <p class="glossary-def">
+                Describing what you want in plain English and letting AI write and edit the
+                code for you.
+              </p>
+              <div class="glossary-analogy">
+                Wedding version: You're the Creative Director; Codex is your ultra-fast
+                stationery &amp; floral studio.
+              </div>
+            </article>
+
+            <article class="glossary-card" data-cat="codex">
+              <div class="glossary-top">
+                <span class="glossary-emoji" aria-hidden="true">💬</span>
+                <span class="pill pill-pink">Codex &amp; AI</span>
+              </div>
+              <h3 class="glossary-term">Prompt</h3>
+              <p class="glossary-def">
+                The message you type to Codex explaining what tweak, addition, or fix you'd
+                like.
+              </p>
+              <div class="glossary-analogy">
+                Wedding version: Your Pinterest moodboard note telling the florist "more
+                soft blush, less neon!"
+              </div>
+            </article>
+
+            <article class="glossary-card" data-cat="codex">
+              <div class="glossary-top">
+                <span class="glossary-emoji" aria-hidden="true">📜</span>
+                <span class="pill pill-pink">Codex &amp; AI</span>
+              </div>
+              <h3 class="glossary-term">Skill</h3>
+              <p class="glossary-def">
+                A reusable instruction sheet you give Codex so it remembers our taste,
+                colors, folder map, and safety rules automatically.
+              </p>
+              <div class="glossary-analogy">
+                Wedding version: Your master Wedding Style Bible that every vendor reads
+                before starting.
+              </div>
+            </article>
+
+            <article class="glossary-card" data-cat="codex">
+              <div class="glossary-top">
+                <span class="glossary-emoji" aria-hidden="true">🎯</span>
+                <span class="pill pill-pink">Codex &amp; AI</span>
+              </div>
+              <h3 class="glossary-term">Solution &amp; Diff</h3>
+              <p class="glossary-def">
+                Codex's proposed edit! A "diff" highlights added lines in green and removed
+                lines in red.
+              </p>
+              <div class="glossary-analogy">
+                Wedding version: Track Changes on the wedding program proof before sending
+                it to the printer.
+              </div>
+            </article>
+
+            <article class="glossary-card" data-cat="git">
+              <div class="glossary-top">
+                <span class="glossary-emoji" aria-hidden="true">📂</span>
+                <span class="pill pill-lavender">Git &amp; GitHub</span>
+              </div>
+              <h3 class="glossary-term">Repo (Repository)</h3>
+              <p class="glossary-def">
+                The shared master folder (<code>yourguyphil/wedding-site</code>) that holds
+                every page, photo link, and style of our website.
+              </p>
+              <div class="glossary-analogy">
+                Wedding version: Our giant heirloom wedding binder — with a cloud copy
+                backed up on GitHub!
+              </div>
+            </article>
+
+            <article class="glossary-card" data-cat="git">
+              <div class="glossary-top">
+                <span class="glossary-emoji" aria-hidden="true">🌿</span>
+                <span class="pill pill-lavender">Git &amp; GitHub</span>
+              </div>
+              <h3 class="glossary-term">Branch (<code>main</code> / <code>master</code>)</h3>
+              <p class="glossary-def">
+                A parallel timeline of the project. Our main live timeline is called
+                <code>main</code> (older projects called it <code>master</code>).
+              </p>
+              <div class="glossary-analogy">
+                Wedding version: The official Master Timeline everyone follows on the big
+                day!
+              </div>
+            </article>
+
+            <article class="glossary-card" data-cat="git">
+              <div class="glossary-top">
+                <span class="glossary-emoji" aria-hidden="true">📌</span>
+                <span class="pill pill-lavender">Git &amp; GitHub</span>
+              </div>
+              <h3 class="glossary-term">Commit</h3>
+              <p class="glossary-def">
+                Saving a timestamped snapshot of your changes on your laptop, tagged with a
+                short note about what you updated.
+              </p>
+              <div class="glossary-analogy">
+                Wedding version: Taking a Polaroid of the seating chart with a cute caption
+                written on the bottom.
+              </div>
+            </article>
+
+            <article class="glossary-card" data-cat="git">
+              <div class="glossary-top">
+                <span class="glossary-emoji" aria-hidden="true">☁️</span>
+                <span class="pill pill-lavender">Git &amp; GitHub</span>
+              </div>
+              <h3 class="glossary-term">Push &amp; Pull</h3>
+              <p class="glossary-def">
+                <strong>Push</strong> uploads your saved commits to GitHub.
+                <strong>Pull</strong> downloads Phil's newest commits down to your laptop.
+              </p>
+              <div class="glossary-analogy">
+                Wedding version: Syncing our shared wedding Google Sheet so we're both
+                looking at the newest guest count!
+              </div>
+            </article>
+
+            <article class="glossary-card" data-cat="git">
+              <div class="glossary-top">
+                <span class="glossary-emoji" aria-hidden="true">⏪</span>
+                <span class="pill pill-lavender">Git &amp; GitHub</span>
+              </div>
+              <h3 class="glossary-term">Revert / Rollback</h3>
+              <p class="glossary-def">
+                A magical undo button that rewinds the website to an earlier commit if
+                anything ever looks weird.
+              </p>
+              <div class="glossary-analogy">
+                Wedding version: A time machine that lets you un-order the polka-dot
+                napkins in 5 seconds.
+              </div>
+            </article>
+
+            <article class="glossary-card" data-cat="live">
+              <div class="glossary-top">
+                <span class="glossary-emoji" aria-hidden="true">🍰</span>
+                <span class="pill pill-blue">Going Live</span>
+              </div>
+              <h3 class="glossary-term">Build &amp; Deploy</h3>
+              <p class="glossary-def">
+                The automatic behind-the-scenes process (run by Vercel) that turns our code
+                files into a fast, live website whenever you push to <code>main</code>.
+              </p>
+              <div class="glossary-analogy">
+                Wedding version: The bakery oven turning your cake recipe into the real
+                tiered masterpiece!
+              </div>
+            </article>
+
+            <article class="glossary-card" data-cat="live">
+              <div class="glossary-top">
+                <span class="glossary-emoji" aria-hidden="true">🌍</span>
+                <span class="pill pill-blue">Going Live</span>
+              </div>
+              <h3 class="glossary-term">Prod (Production)</h3>
+              <p class="glossary-def">
+                Short for "production" — the real, live wedding website that our guests
+                (and we on <code>/secret</code>) actually visit!
+              </p>
+              <div class="glossary-analogy">
+                Wedding version: Opening the ballroom doors — it's showtime!
+              </div>
+            </article>
+
+            <article class="glossary-card" data-cat="live">
+              <div class="glossary-top">
+                <span class="glossary-emoji" aria-hidden="true">🩺</span>
+                <span class="pill pill-blue">Going Live</span>
+              </div>
+              <h3 class="glossary-term">Typecheck &amp; Lint</h3>
+              <p class="glossary-def">
+                An automatic spell-checker for code (<code>bun run check</code>) that
+                catches typos before the live build runs.
+              </p>
+              <div class="glossary-analogy">
+                Wedding version: Proofreading every guest's name before calligraphy prints
+                the envelopes.
+              </div>
+            </article>
+
+            <article class="glossary-card" data-cat="site">
+              <div class="glossary-top">
+                <span class="glossary-emoji" aria-hidden="true">🗝️</span>
+                <span class="pill pill-sage">Our Site</span>
+              </div>
+              <h3 class="glossary-term">Route (like <code>/secret</code>)</h3>
+              <p class="glossary-def">
+                The piece of the web address after the slash that takes you to a specific
+                page — like <code>/faq</code>, <code>/our-story</code>, or our private
+                <code>/secret</code> hub.
+              </p>
+              <div class="glossary-analogy">
+                Wedding version: Different rooms at the venue — the Main Hall vs. the cozy
+                VIP Bridal Suite!
+              </div>
+            </article>
+
+            <article class="glossary-card" data-cat="site">
+              <div class="glossary-top">
+                <span class="glossary-emoji" aria-hidden="true">💌</span>
+                <span class="pill pill-sage">Our Site</span>
+              </div>
+              <h3 class="glossary-term">PR (Pull Request)</h3>
+              <p class="glossary-def">
+                A polite "hey Phil, want to review these edits before we put them on
+                <code>main</code>?" envelope on GitHub. You don't even need one for normal
+                tweaks — pushing straight to <code>main</code> is totally fine!
+              </p>
+              <div class="glossary-analogy">
+                Wedding version: Texting Phil two fabric swatches and asking "which one do
+                you like better?" before buying.
+              </div>
+            </article>
+          </div>
+
+          <div class="glossary-empty" id="glossaryEmpty">
+            No matching words yet — try another term, or just ask Codex to define it for you! 💬
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Editorial Footer -->
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-monogram">P &amp; M</div>
+        <p class="footer-note">
+          Made with love so you can make our wedding site &amp; <code>/secret</code>
+          planning hub feel 100% yours. Happy vibe coding!
+        </p>
+        <div class="footer-links">
+          <a href="#top">Back to top ↑</a>
+          <a href="#steps">5-Step Guide</a>
+          <a href="#skill">Copy Codex Skill</a>
+          <a href="https://github.com/yourguyphil/wedding-site" target="_blank" rel="noopener noreferrer">
+            Wedding Site Repo ↗
+          </a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Copy Toast -->
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
